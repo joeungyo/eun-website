@@ -71,15 +71,12 @@
         </div>
     </header>
 
-<!-- 메인 콘텐츠 시작 -->
+    <!-- 메인 콘텐츠 시작 -->
     <!-- 히어로 이미지 섹션 시작 -->
     <section class="character-hero-section">
-        
-        <!-- 원본 이미지를 <img> 태그로 추가 -->
         <img src="image/hero_background.png" alt="읽:꼬 친구들" class="character-hero-image">
         
         <div class="character-hero-content">
-            <!-- 텍스트 전체를 감싸는 컨테이너 (위로 올리기 위해 추가됨) -->
             <div class="character-hero-text-container">
                 <h1 class="character-hero-title">읽:꼬 친구들 소개</h1>
                 <p class="character-hero-subtitle">
@@ -88,150 +85,161 @@
                 </p>
             </div>
         </div>
-
     </section>
-   <!-- 캐릭터 소개 섹션 시작 -->
-<section class="characters-section">
-    <div class="characters-header">
-        <h2>CHARACTERS</h2>
-        <p>
-            친구들이 잎글 마을로 모험을 떠난 이유는 '보물'을 찾기 위해서예요.<br>
-            잎글 마을을 모험하면서 보물을 찾고, 글을 읽는 실력이 쑥쑥 성장합니다!<br>
-            잎글 마을 친구들과 함께 모험을 떠나볼까요?
-        </p>
-    </div>
 
-    <div class="carousel-container">
-        <!-- 왼쪽 화살표 -->
-        <button class="carousel-arrow left-arrow" aria-label="이전 캐릭터">&lt;</button>
-
-        <div class="carousel-track" id="characterTrack">
-            
-            <!-- 1번 카드 (오렌지) -->
-            <div class="character-card active-card">
-                <div class="card-image-wrap" style="background-color: #FFF6E5;">
-                    <img src="image/c1.png" alt="잉꼬" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=1'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #FFA200;">
-                    <div class="card-tags">
-                        <span class="tag">#모험</span><span class="tag">#앵무새</span><span class="tag">#조력자</span>
-                    </div>
-                    <h3 class="card-name">잉꼬</h3>
-                    <p class="card-desc">혼자 모험을 떠나기를 무서우면<br>나와 함께 잎글 마을로 모험을 떠나보자!</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
-            <!-- 2번 카드 (블루) -->
-            <div class="character-card next-card">
-                <div class="card-image-wrap" style="background-color: #FFF2E3;">
-                    <img src="image/c2.png" alt="캐릭터2" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=2'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #6F3C20;">
-                    <div class="card-tags">
-                        <span class="tag">#모음</span><span class="tag">#광부</span><span class="tag">#두더지</span>
-                    </div>
-                    <h3 class="card-name">두두</h3>
-                    <p class="card-desc">모음은 한글의 가장 기본이 되는 단계야<br>나와 함께 모음을 같이 배워볼래?</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
-            <!-- 3번 카드 (핑크) -->
-            <div class="character-card">
-                <div class="card-image-wrap" style="background-color: #FEFAEF;">
-                    <img src="image/c3.png" alt="캐릭터3" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=3'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #FCBF63;">
-                    <div class="card-tags">
-                        <span class="tag">#자음</span><span class="tag">#꿀곰</span><span class="tag">#곰</span>
-                    </div>
-                    <h3 class="card-name">꾸미</h3>
-                    <p class="card-desc">자음은 모음과 결합하여 단단한 틀을 만들어<br>나와 함께 자음을 배워볼래?</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
-            <!-- 4번 카드 (그린) -->
-            <div class="character-card">
-                <div class="card-image-wrap" style="background-color: #FDFEFF;">
-                    <img src="image/c4.png" alt="캐릭터4" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=4'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #5EC3FF;">
-                    <div class="card-tags">
-                        <span class="tag">#음운 인식</span><span class="tag">#목수</span><span class="tag">#비버</span>
-                    </div>
-                    <h3 class="card-name">바오</h3>
-                    <p class="card-desc">음운 인식은 말소리를 분리하고 합성하는 단계야<br>나와 함께 음운 인식을 배워볼래?</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
-            <!-- 5번 카드 (퍼플) -->
-            <div class="character-card">
-                <div class="card-image-wrap" style="background-color: #F8F8F8;">
-                    <img src="image/c5.png" alt="캐릭터5" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=5'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #9ED900;">
-                    <div class="card-tags">
-                        <span class="tag">#해독</span><span class="tag">#정원사</span><span class="tag">#코알라</span>
-                    </div>
-                    <h3 class="card-name">루이</h3>
-                    <p class="card-desc">해독은 글자를 소리로 바꾸는 단계야<br>나와 함께 해독을 배워볼래?</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
-            <!-- 6번 카드 (스카이/민트) -->
-            <div class="character-card">
-                <div class="card-image-wrap" style="background-color: #F2FFEA;">
-                    <img src="image/c6.png" alt="캐릭터6" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=6'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #43B500;">
-                    <div class="card-tags">
-                        <span class="tag">#음운 변동</span><span class="tag">#화가</span><span class="tag">#카멜레온</span>
-                    </div>
-                    <h3 class="card-name">레오</h3>
-                    <p class="card-desc">음운 변동은 표기와 실제 발음을 배우는 단계야<br>나와 함께 음운 변동을 배워볼래?</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
-            <!-- 7번 카드 (옐로우) -->
-            <div class="character-card prev-card">
-                <div class="card-image-wrap" style="background-color: #FFEEEE;">
-                    <img src="image/c7.png" alt="캐릭터7" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=7'">
-                </div>
-                <div class="card-info-wrap" style="background-color: #FF575A;">
-                    <div class="card-tags">
-                        <span class="tag">#철자</span><span class="tag">#우체부</span><span class="tag">#부엉이</span>
-                    </div>
-                    <h3 class="card-name">우엉이</h3>
-                    <p class="card-desc">철자는 완전한 문장을 쓰고 완성하는 최종 단계야<br>나와 함께 철자를 배워볼래?</p>
-                    <button class="btn-more">더보기</button>
-                </div>
-            </div>
-
+    <!-- 캐릭터 소개 섹션 시작 -->
+    <section class="characters-section">
+        <div class="characters-header">
+            <h2>CHARACTERS</h2>
+            <p>
+                친구들이 잎글 마을로 모험을 떠난 이유는 '보물'을 찾기 위해서예요.<br>
+                잎글 마을을 모험하면서 보물을 찾고, 글을 읽는 실력이 쑥쑥 성장합니다!<br>
+                잎글 마을 친구들과 함께 모험을 떠나볼까요?
+            </p>
         </div>
 
-        <!-- 오른쪽 화살표 -->
-        <button class="carousel-arrow right-arrow" aria-label="다음 캐릭터">&gt;</button>
+        <div class="carousel-container">
+            <!-- 왼쪽 화살표 -->
+            <button class="carousel-arrow left-arrow" aria-label="이전 캐릭터">&lt;</button>
+
+            <div class="carousel-track" id="characterTrack">
+                
+                <!-- 1번 카드 (오렌지) -->
+                <div class="character-card active-card">
+                    <div class="card-image-wrap" style="background-color: #FFF6E5;">
+                        <img src="image/c1.png" alt="잉꼬" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=1'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #FFA200;">
+                        <div class="card-tags">
+                            <span class="tag">#모험</span><span class="tag">#앵무새</span><span class="tag">#조력자</span>
+                        </div>
+                        <h3 class="card-name">잉꼬</h3>
+                        <p class="card-desc">혼자 모험을 떠나기를 무서우면<br>나와 함께 잎글 마을로 모험을 떠나보자!</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+                <!-- 2번 카드 (블루) -->
+                <div class="character-card next-card">
+                    <div class="card-image-wrap" style="background-color: #FFF2E3;">
+                        <img src="image/c2.png" alt="캐릭터2" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=2'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #6F3C20;">
+                        <div class="card-tags">
+                            <span class="tag">#모음</span><span class="tag">#광부</span><span class="tag">#두더지</span>
+                        </div>
+                        <h3 class="card-name">두두</h3>
+                        <p class="card-desc">모음은 한글의 가장 기본이 되는 단계야<br>나와 함께 모음을 같이 배워볼래?</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+                <!-- 3번 카드 (핑크) -->
+                <div class="character-card">
+                    <div class="card-image-wrap" style="background-color: #FEFAEF;">
+                        <img src="image/c3.png" alt="캐릭터3" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=3'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #FCBF63;">
+                        <div class="card-tags">
+                            <span class="tag">#자음</span><span class="tag">#꿀곰</span><span class="tag">#곰</span>
+                        </div>
+                        <h3 class="card-name">꾸미</h3>
+                        <p class="card-desc">자음은 모음과 결합하여 단단한 틀을 만들어<br>나와 함께 자음을 배워볼래?</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+                <!-- 4번 카드 (그린) -->
+                <div class="character-card">
+                    <div class="card-image-wrap" style="background-color: #FDFEFF;">
+                        <img src="image/c4.png" alt="캐릭터4" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=4'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #5EC3FF;">
+                        <div class="card-tags">
+                            <span class="tag">#음운 인식</span><span class="tag">#목수</span><span class="tag">#비버</span>
+                        </div>
+                        <h3 class="card-name">바오</h3>
+                        <p class="card-desc">음운 인식은 말소리를 분리하고 합성하는 단계야<br>나와 함께 음운 인식을 배워볼래?</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+                <!-- 5번 카드 (퍼플) -->
+                <div class="character-card">
+                    <div class="card-image-wrap" style="background-color: #F8F8F8;">
+                        <img src="image/c5.png" alt="캐릭터5" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=5'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #9ED900;">
+                        <div class="card-tags">
+                            <span class="tag">#해독</span><span class="tag">#정원사</span><span class="tag">#코알라</span>
+                        </div>
+                        <h3 class="card-name">루이</h3>
+                        <p class="card-desc">해독은 글자를 소리로 바꾸는 단계야<br>나와 함께 해독을 배워볼래?</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+                <!-- 6번 카드 (스카이/민트) -->
+                <div class="character-card">
+                    <div class="card-image-wrap" style="background-color: #F2FFEA;">
+                        <img src="image/c6.png" alt="캐릭터6" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=6'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #43B500;">
+                        <div class="card-tags">
+                            <span class="tag">#음운 변동</span><span class="tag">#화가</span><span class="tag">#카멜레온</span>
+                        </div>
+                        <h3 class="card-name">레오</h3>
+                        <p class="card-desc">음운 변동은 표기와 실제 발음을 배우는 단계야<br>나와 함께 음운 변동을 배워볼래?</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+                <!-- 7번 카드 (옐로우) -->
+                <div class="character-card prev-card">
+                    <div class="card-image-wrap" style="background-color: #FFEEEE;">
+                        <img src="image/c7.png" alt="캐릭터7" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=7'">
+                    </div>
+                    <div class="card-info-wrap" style="background-color: #FF575A;">
+                        <div class="card-tags">
+                            <span class="tag">#철자</span><span class="tag">#우체부</span><span class="tag">#부엉이</span>
+                        </div>
+                        <h3 class="card-name">우엉이</h3>
+                        <p class="card-desc">철자는 완전한 문장을 쓰고 완성하는 최종 단계야<br>나와 함께 철자를 배워볼래?</p>
+                        <button class="btn-more">더보기</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 오른쪽 화살표 -->
+            <button class="carousel-arrow right-arrow" aria-label="다음 캐릭터">&gt;</button>
+        </div>
+
+        <!-- 하단 페이지네이션 (점 7개) -->
+        <div class="carousel-pagination">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- 캐릭터 상세 정보 모달 창 추가 -->
+    <div class="modal-overlay" id="characterModal">
+        <div class="modal-box">
+            <button class="close-btn" id="modalCloseBtn">&times;</button>
+            <h2 class="modal-main-title" id="modalTitle">캐릭터 이름</h2>
+            <div class="modal-content-body" id="modalContent">
+                <!-- 상세 내용 동적 삽입 -->
+            </div>
+        </div>
     </div>
 
-    <!-- 하단 페이지네이션 (점 7개로 추가) -->
-    <div class="carousel-pagination">
-        <span class="dot active"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-    </div>
-</section>
- <footer>
+    <footer>
         <div class="footer-container">
-            
             <div class="footer-top">
                 <nav class="footer-nav">
                     <ul>
@@ -242,12 +250,8 @@
                     </ul>
                 </nav>
                 <div class="footer-apps">
-                    <a href="#" class="app-btn">
-                        <span class="icon">▶</span> 플레이 스토어
-                    </a>
-                    <a href="#" class="app-btn">
-                        <span class="icon"></span> 앱 스토어
-                    </a>
+                    <a href="#" class="app-btn"><span class="icon">▶</span> 플레이 스토어</a>
+                    <a href="#" class="app-btn"><span class="icon"></span> 앱 스토어</a>
                 </div>
             </div>
 
@@ -281,71 +285,110 @@
             </div>
         </div>
     </footer>
-<!-- 캐릭터 소개 섹션 끝 -->
- <script>
-document.addEventListener('DOMContentLoaded', function() {
-    const cards = document.querySelectorAll('.character-card');
-    const dots = document.querySelectorAll('.dot');
-    const leftArrow = document.querySelector('.left-arrow');
-    const rightArrow = document.querySelector('.right-arrow');
 
-    let currentIndex = 0;
-    const totalCards = cards.length;
+    <!-- 자바스크립트 영역 -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const cards = document.querySelectorAll('.character-card');
+        const dots = document.querySelectorAll('.dot');
+        const leftArrow = document.querySelector('.left-arrow');
+        const rightArrow = document.querySelector('.right-arrow');
 
-    function updateCarousel(index) {
-        // 모든 클래스 초기화
-        cards.forEach(card => {
-            card.classList.remove('active-card', 'prev-card', 'next-card');
+        let currentIndex = 0;
+        const totalCards = cards.length;
+
+        function updateCarousel(index) {
+            cards.forEach(card => {
+                card.classList.remove('active-card', 'prev-card', 'next-card');
+            });
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            const prevIndex = (index === 0) ? totalCards - 1 : index - 1;
+            const nextIndex = (index === totalCards - 1) ? 0 : index + 1;
+
+            cards[index].classList.add('active-card');
+            cards[prevIndex].classList.add('prev-card');
+            cards[nextIndex].classList.add('next-card');
+
+            if(dots[index]) dots[index].classList.add('active');
+            
+            currentIndex = index;
+        }
+
+        leftArrow.addEventListener('click', () => {
+            let newIndex = (currentIndex === 0) ? totalCards - 1 : currentIndex - 1;
+            updateCarousel(newIndex);
         });
-        dots.forEach(dot => dot.classList.remove('active'));
 
-        // 무한 슬라이드를 위한 인덱스 계산
-        const prevIndex = (index === 0) ? totalCards - 1 : index - 1;
-        const nextIndex = (index === totalCards - 1) ? 0 : index + 1;
-
-        // 알맞은 위치에 클래스 부여 (이 클래스들이 CSS의 위치를 변경시켜 슬라이드 애니메이션을 발생시킵니다)
-        cards[index].classList.add('active-card');
-        cards[prevIndex].classList.add('prev-card');
-        cards[nextIndex].classList.add('next-card');
-
-        // 하단 닷 업데이트
-        if(dots[index]) dots[index].classList.add('active');
-        
-        currentIndex = index;
-    }
-
-    // 화살표 클릭 이벤트
-    leftArrow.addEventListener('click', () => {
-        let newIndex = (currentIndex === 0) ? totalCards - 1 : currentIndex - 1;
-        updateCarousel(newIndex);
-    });
-
-    rightArrow.addEventListener('click', () => {
-        let newIndex = (currentIndex === totalCards - 1) ? 0 : currentIndex + 1;
-        updateCarousel(newIndex);
-    });
-
-    // 하단 점(Pagination) 클릭 이벤트
-    dots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-            updateCarousel(index);
+        rightArrow.addEventListener('click', () => {
+            let newIndex = (currentIndex === totalCards - 1) ? 0 : currentIndex + 1;
+            updateCarousel(newIndex);
         });
-    });
 
-    // 양옆에 살짝 보이는 카드(사이드 카드)를 클릭해도 슬라이드 되도록 추가
-    cards.forEach((card, index) => {
-        card.addEventListener('click', () => {
-            if(card.classList.contains('prev-card') || card.classList.contains('next-card')) {
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
                 updateCarousel(index);
+            });
+        });
+
+        cards.forEach((card, index) => {
+            card.addEventListener('click', () => {
+                if(card.classList.contains('prev-card') || card.classList.contains('next-card')) {
+                    updateCarousel(index);
+                }
+            });
+        });
+
+        updateCarousel(0);
+
+        /* ==========================================
+           모달 창 제어 스크립트
+           ========================================== */
+        const modalOverlay = document.getElementById('characterModal');
+        const modalCloseBtn = document.getElementById('modalCloseBtn');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalContent = document.getElementById('modalContent');
+        const moreButtons = document.querySelectorAll('.btn-more');
+
+        // 캐릭터별 상세 데이터
+        const characterDetails = {
+            "잉꼬": { title: "모험의 조력자 - 잉꼬", desc: "혼자 모험을 떠나기 무서울 때 든든한 길잡이가 되어주는 앵무새 친구입니다." },
+            "두두": { title: "모음 광부 - 두두", desc: "한글의 가장 기본이 되는 모음을 땅속 보물처럼 캐내어 재미있게 알려줍니다." },
+            "꾸미": { title: "꿀곰 자음 - 꾸미", desc: "자음과 모음을 결합해 단단한 글자 틀을 만들어주는 다정한 곰돌이입니다." },
+            "바오": { title: "음운 인식 목수 - 바오", desc: "말소리를 정확하게 분리하고 합성하는 목공 솜씨가 뛰어난 비버입니다." },
+            "루이": { title: "해독 정원사 - 루이", desc: "글자를 예쁜 소리로 피어내는 초록빛 정원사 코알라입니다." },
+            "레오": { title: "음운 변동 화가 - 레오", desc: "표기와 실제 발음의 다채로운 변화를 그림으로 그려주는 카멜레온입니다." },
+            "우엉이": { title: "철자 우체부 - 우엉이", desc: "완전한 문장을 편지에 담아 안전하게 배달해 주는 최종 단계의 부엉이입니다." }
+        };
+
+        moreButtons.forEach((btn) => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const card = btn.closest('.character-card');
+                const name = card.querySelector('.card-name').textContent;
+                
+                if (characterDetails[name]) {
+                    modalTitle.textContent = characterDetails[name].title;
+                    modalContent.innerHTML = `<p>${characterDetails[name].desc}</p>`;
+                } else {
+                    modalTitle.textContent = name;
+                    modalContent.innerHTML = `<p>상세 정보 준비 중입니다.</p>`;
+                }
+
+                modalOverlay.style.display = 'flex';
+            });
+        });
+
+        modalCloseBtn.addEventListener('click', () => {
+            modalOverlay.style.display = 'none';
+        });
+
+        modalOverlay.addEventListener('click', (e) => {
+            if (e.target === modalOverlay) {
+                modalOverlay.style.display = 'none';
             }
         });
     });
-
-    // 초기화
-    updateCarousel(0);
-});
-</script>
+    </script>
 </body>
 </html>
-
-     
