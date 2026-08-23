@@ -72,7 +72,6 @@
     </header>
 
     <!-- 메인 콘텐츠 시작 -->
-    <!-- 히어로 이미지 섹션 시작 -->
     <section class="character-hero-section">
         <img src="image/hero_background.png" alt="읽:꼬 친구들" class="character-hero-image">
         
@@ -87,7 +86,6 @@
         </div>
     </section>
 
-    <!-- 캐릭터 소개 섹션 시작 -->
     <section class="characters-section">
         <div class="characters-header">
             <h2>CHARACTERS</h2>
@@ -99,7 +97,6 @@
         </div>
 
         <div class="carousel-container">
-            <!-- 왼쪽 화살표 -->
             <button class="carousel-arrow left-arrow" aria-label="이전 캐릭터">&lt;</button>
 
             <div class="carousel-track" id="characterTrack">
@@ -122,7 +119,7 @@
                 <!-- 2번 카드 (블루) -->
                 <div class="character-card next-card">
                     <div class="card-image-wrap" style="background-color: #FFF2E3;">
-                        <img src="image/c2.png" alt="캐릭터2" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=2'">
+                        <img src="image/c2.png" alt="두두" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=2'">
                     </div>
                     <div class="card-info-wrap" style="background-color: #6F3C20;">
                         <div class="card-tags">
@@ -137,7 +134,7 @@
                 <!-- 3번 카드 (핑크) -->
                 <div class="character-card">
                     <div class="card-image-wrap" style="background-color: #FEFAEF;">
-                        <img src="image/c3.png" alt="캐릭터3" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=3'">
+                        <img src="image/c3.png" alt="꾸미" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=3'">
                     </div>
                     <div class="card-info-wrap" style="background-color: #FCBF63;">
                         <div class="card-tags">
@@ -152,7 +149,7 @@
                 <!-- 4번 카드 (그린) -->
                 <div class="character-card">
                     <div class="card-image-wrap" style="background-color: #FDFEFF;">
-                        <img src="image/c4.png" alt="캐릭터4" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=4'">
+                        <img src="image/c4.png" alt="바오" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=4'">
                     </div>
                     <div class="card-info-wrap" style="background-color: #5EC3FF;">
                         <div class="card-tags">
@@ -167,7 +164,7 @@
                 <!-- 5번 카드 (퍼플) -->
                 <div class="character-card">
                     <div class="card-image-wrap" style="background-color: #F8F8F8;">
-                        <img src="image/c5.png" alt="캐릭터5" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=5'">
+                        <img src="image/c5.png" alt="루이" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=5'">
                     </div>
                     <div class="card-info-wrap" style="background-color: #9ED900;">
                         <div class="card-tags">
@@ -182,7 +179,7 @@
                 <!-- 6번 카드 (스카이/민트) -->
                 <div class="character-card">
                     <div class="card-image-wrap" style="background-color: #F2FFEA;">
-                        <img src="image/c6.png" alt="캐릭터6" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=6'">
+                        <img src="image/c6.png" alt="레오" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=6'">
                     </div>
                     <div class="card-info-wrap" style="background-color: #43B500;">
                         <div class="card-tags">
@@ -197,7 +194,7 @@
                 <!-- 7번 카드 (옐로우) -->
                 <div class="character-card prev-card">
                     <div class="card-image-wrap" style="background-color: #FFEEEE;">
-                        <img src="image/c7.png" alt="캐릭터7" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=7'">
+                        <img src="image/c7.png" alt="우엉이" class="character-img" onerror="this.src='https://via.placeholder.com/300x400?text=7'">
                     </div>
                     <div class="card-info-wrap" style="background-color: #FF575A;">
                         <div class="card-tags">
@@ -211,11 +208,9 @@
 
             </div>
 
-            <!-- 오른쪽 화살표 -->
             <button class="carousel-arrow right-arrow" aria-label="다음 캐릭터">&gt;</button>
         </div>
 
-        <!-- 하단 페이지네이션 (점 7개) -->
         <div class="carousel-pagination">
             <span class="dot active"></span>
             <span class="dot"></span>
@@ -227,13 +222,13 @@
         </div>
     </section>
 
-    <!-- 캐릭터 상세 정보 모달 창 추가 -->
-    <div class="modal-overlay" id="characterModal">
-        <div class="modal-box">
-            <button class="close-btn" id="modalCloseBtn">&times;</button>
-            <h2 class="modal-main-title" id="modalTitle">캐릭터 이름</h2>
-            <div class="modal-content-body" id="modalContent">
-                <!-- 상세 내용 동적 삽입 -->
+    <!-- 캐릭터 상세 정보 모달 창 -->
+    <div class="character-modal-overlay" id="characterModal">
+        <div class="character-modal-box">
+            <button class="character-modal-close-btn" id="modalCloseBtn">&times;</button>
+            <h2 class="character-modal-main-title" id="modalTitle">캐릭터 이름</h2>
+            <div class="character-modal-content-body" id="modalContent">
+                <!-- 6개의 이미지가 동적으로 삽입될 공간 -->
             </div>
         </div>
     </div>
@@ -342,7 +337,7 @@
         updateCarousel(0);
 
         /* ==========================================
-           모달 창 제어 스크립트
+           모달 창 제어 및 캐릭터별 6개 이미지 데이터
            ========================================== */
         const modalOverlay = document.getElementById('characterModal');
         const modalCloseBtn = document.getElementById('modalCloseBtn');
@@ -350,15 +345,36 @@
         const modalContent = document.getElementById('modalContent');
         const moreButtons = document.querySelectorAll('.btn-more');
 
-        // 캐릭터별 상세 데이터
+        // 캐릭터별 이름과 6개의 이미지 경로 설정 (이미지 파일명은 상황에 맞게 수정 가능)
         const characterDetails = {
-            "잉꼬": { title: "모험의 조력자 - 잉꼬", desc: "혼자 모험을 떠나기 무서울 때 든든한 길잡이가 되어주는 앵무새 친구입니다." },
-            "두두": { title: "모음 광부 - 두두", desc: "한글의 가장 기본이 되는 모음을 땅속 보물처럼 캐내어 재미있게 알려줍니다." },
-            "꾸미": { title: "꿀곰 자음 - 꾸미", desc: "자음과 모음을 결합해 단단한 글자 틀을 만들어주는 다정한 곰돌이입니다." },
-            "바오": { title: "음운 인식 목수 - 바오", desc: "말소리를 정확하게 분리하고 합성하는 목공 솜씨가 뛰어난 비버입니다." },
-            "루이": { title: "해독 정원사 - 루이", desc: "글자를 예쁜 소리로 피어내는 초록빛 정원사 코알라입니다." },
-            "레오": { title: "음운 변동 화가 - 레오", desc: "표기와 실제 발음의 다채로운 변화를 그림으로 그려주는 카멜레온입니다." },
-            "우엉이": { title: "철자 우체부 - 우엉이", desc: "완전한 문장을 편지에 담아 안전하게 배달해 주는 최종 단계의 부엉이입니다." }
+            "잉꼬": {
+                title: "잉꼬",
+                images: ["image/c1_1.png", "image/c1_2.png", "image/c1_3.png", "image/c1_4.png", "image/c1_5.png", "image/c1_6.png"]
+            },
+            "두두": {
+                title: "두두",
+                images: ["image/c2_1.png", "image/c2_2.png", "image/c2_3.png", "image/c2_4.png", "image/c2_5.png", "image/c2_6.png"]
+            },
+            "꾸미": {
+                title: "꾸미",
+                images: ["image/c3_1.png", "image/c3_2.png", "image/c3_3.png", "image/c3_4.png", "image/c3_5.png", "image/c3_6.png"]
+            },
+            "바오": {
+                title: "바오",
+                images: ["image/c4_1.png", "image/c4_2.png", "image/c4_3.png", "image/c4_4.png", "image/c4_5.png", "image/c4_6.png"]
+            },
+            "루이": {
+                title: "루이",
+                images: ["image/c5_1.png", "image/c5_2.png", "image/c5_3.png", "image/c5_4.png", "image/c5_5.png", "image/c5_6.png"]
+            },
+            "레오": {
+                title: "레오",
+                images: ["image/c6_1.png", "image/c6_2.png", "image/c6_3.png", "image/c6_4.png", "image/c6_5.png", "image/c6_6.png"]
+            },
+            "우엉이": {
+                title: "우엉이",
+                images: ["image/c7_1.png", "image/c7_2.png", "image/c7_3.png", "image/c7_4.png", "image/c7_5.png", "image/c7_6.png"]
+            }
         };
 
         moreButtons.forEach((btn) => {
@@ -369,10 +385,18 @@
                 
                 if (characterDetails[name]) {
                     modalTitle.textContent = characterDetails[name].title;
-                    modalContent.innerHTML = `<p>${characterDetails[name].desc}</p>`;
+                    
+                    // 6개 이미지를 grid 구조로 생성하여 삽입
+                    let imageHtml = '<div class="character-modal-grid">';
+                    characterDetails[name].images.forEach(imgSrc => {
+                        imageHtml += `<img src="${imgSrc}" alt="${name}" onerror="this.src='https://via.placeholder.com/180x180?text=Image'">`;
+                    });
+                    imageHtml += '</div>';
+                    
+                    modalContent.innerHTML = imageHtml;
                 } else {
                     modalTitle.textContent = name;
-                    modalContent.innerHTML = `<p>상세 정보 준비 중입니다.</p>`;
+                    modalContent.innerHTML = `<p style="text-align:center;">상세 정보 준비 중입니다.</p>`;
                 }
 
                 modalOverlay.style.display = 'flex';

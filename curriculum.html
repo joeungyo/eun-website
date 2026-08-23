@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>읽:꼬 - 커리큘럼</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* 헤더 스크롤 시 부드러운 배경 및 그림자 효과 */
+        header {
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        header.scrolled {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+    </style>
 </head>
 <body>
 
@@ -37,6 +47,9 @@
                 </li>
             </ul>
         </nav>
+
+        <!-- 서브 네비게이션 배경 영역 추가 -->
+        <div class="header-submenu-bg"></div>
     </header>
 
     <main>
@@ -121,7 +134,6 @@
         </section>
 
         <!-- 나무 섹션 (캐릭터 호버 & 클릭 시 모달 오픈) -->
-        <!-- 나무 섹션 (말풍선 클릭 시 모달 오픈) -->
         <section class="curri-tree-section">
             <h2 class="curri-tree-title">읽:꼬에선 이렇게 훈련해요</h2> 
             
@@ -129,41 +141,39 @@
                 <img src="image/tree.png" alt="나무" class="curri-tree-image">
 
                 <div class="character-area char-1">
-                    <img src="image/bubble1.png" class="speech-bubble" onclick="openModal(1)" style="cursor: pointer;">
-                    <img src="image/char1.png" class="character-img">
+                    <img src="image/bubble1.png" class="speech-bubble" onclick="openModal(1)" style="cursor: pointer;" alt="말풍선1">
+                    <img src="image/char1.png" class="character-img" alt="캐릭터1">
                 </div>
                 <div class="character-area char-2">
-                    <img src="image/bubble2.png" class="speech-bubble" onclick="openModal(2)" style="cursor: pointer;">
-                    <img src="image/char2.png" class="character-img">
+                    <img src="image/bubble2.png" class="speech-bubble" onclick="openModal(2)" style="cursor: pointer;" alt="말풍선2">
+                    <img src="image/char2.png" class="character-img" alt="캐릭터2">
                 </div>
                 <div class="character-area char-3">
-                    <img src="image/bubble3.png" class="speech-bubble" onclick="openModal(3)" style="cursor: pointer;">
-                    <img src="image/char3.png" class="character-img">
+                    <img src="image/bubble3.png" class="speech-bubble" onclick="openModal(3)" style="cursor: pointer;" alt="말풍선3">
+                    <img src="image/char3.png" class="character-img" alt="캐릭터3">
                 </div>
                 <div class="character-area char-4">
-                    <img src="image/bubble4.png" class="speech-bubble" onclick="openModal(4)" style="cursor: pointer;">
-                    <img src="image/char4.png" class="character-img">
+                    <img src="image/bubble4.png" class="speech-bubble" onclick="openModal(4)" style="cursor: pointer;" alt="말풍선4">
+                    <img src="image/char4.png" class="character-img" alt="캐릭터4">
                 </div>
                 <div class="character-area char-5">
-                    <img src="image/bubble5.png" class="speech-bubble" onclick="openModal(5)" style="cursor: pointer;">
-                    <img src="image/char5.png" class="character-img">
+                    <img src="image/bubble5.png" class="speech-bubble" onclick="openModal(5)" style="cursor: pointer;" alt="말풍선5">
+                    <img src="image/char5.png" class="character-img" alt="캐릭터5">
                 </div>
                 <div class="character-area char-6">
-                    <img src="image/bubble6.png" class="speech-bubble" onclick="openModal(6)" style="cursor: pointer;">
-                    <img src="image/char6.png" class="character-img">
+                    <img src="image/bubble6.png" class="speech-bubble" onclick="openModal(6)" style="cursor: pointer;" alt="말풍선6">
+                    <img src="image/char6.png" class="character-img" alt="캐릭터6">
                 </div>
             </div>
         </section>
+
         <!-- 읽:꼬 학습 팁 및 커리큘럼 자세히 보기 CTA 섹션 -->
-
-<section class="curri-cta-section">
-
-<img src="image/arrow_down.png" alt="아래로 화살표" class="curri-cta-arrow">
-<img src="image/leaf_tip.png" alt="팁 잎" class="curri-cta-leaf">
-<p class="curri-cta-tip">각 단계는 매일 10~15분씩 진행하면<br>아이에게 더욱 효과적이에요.</p>
-<a href="#" class="curri-cta-button">커리큘럼 자세히보기 <span class="curri-button-arrow">→</span></a>
-
-</section>
+        <section class="curri-cta-section">
+            <img src="image/arrow_down.png" alt="아래로 화살표" class="curri-cta-arrow">
+            <img src="image/leaf_tip.png" alt="팁 잎" class="curri-cta-leaf">
+            <p class="curri-cta-tip">각 단계는 매일 10~15분씩 진행하면<br>아이에게 더욱 효과적이에요.</p>
+            <a href="#" class="curri-cta-button">커리큘럼 자세히보기 <span class="curri-button-arrow">→</span></a>
+        </section>
     </main>
 
    <!-- 디테일 모달 창 (스크롤 가능 + 리본 포함) -->
@@ -257,7 +267,8 @@
             </div>
         </div>
     </div>
-  <footer>
+
+    <footer>
         <div class="footer-container">
             <div class="footer-top">
                 <nav class="footer-nav">
@@ -368,6 +379,16 @@
                 modal.style.display = 'none';
             }
         }
+
+        // 헤더 스크롤 감지
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
     </script>
 </body>
 </html>

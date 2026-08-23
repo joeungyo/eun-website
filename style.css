@@ -808,147 +808,164 @@ header .logo img {
    11. [섹션 9] 훈련 모듈 슬라이더 영역
    - 설명: 책 모양의 배경 이미지 위에서 훈련 모듈 카드가 넘겨지는 UI
 ========================================================================== */
-.module-slider-section {
+/* ==========================================================================
+   11. [섹션 9] 훈련 모듈 슬라이더 영역 (비율 유지 및 레이아웃 수정본)
+========================================================================== */
+.book-slider-section {
     background-color: #FFEDEB; 
-    padding: 120px 20px 200px;
+    padding: 120px 20px 220px;
     text-align: center;
 }
-.module-header {
+.book-header {
     margin-bottom: 60px;
 }
-.module-header h2 {
-    font-size: 32px;
+.book-header h2 {
+    font-size: 36px;
     font-weight: 800;
     color: #111;
     margin-bottom: 20px;
 }
-.module-header p {
-    font-size: 18px;
+.book-header p {
+    font-size: 20px;
     font-weight: 500;
     color: #444;
     line-height: 1.6;
 }
-.slider-container {
+.book-slider-container {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 40px;
-    max-width: 1100px;
+    gap: 50px;
+    max-width: 1300px;
     margin: 0 auto;
     position: relative; 
 }
-.slider-arrow-btn {
-    width: 70px;
-    height: 70px;
+.book-arrow-btn {
+    width: 80px;
+    height: 80px;
     background-color: #ffffff;
     border: none;
     border-radius: 50%;
-    font-size: 24px;
+    font-size: 28px;
     color: #cccccc; 
     cursor: pointer;
     box-shadow: 0 5px 15px rgba(0,0,0,0.03);
     transition: all 0.2s ease;
 }
-.slider-arrow-btn:hover {
+.book-arrow-btn:hover {
     color: #333;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
 }
-.slider-card-wrapper {
+
+.book-card-wrapper {
     position: relative;
-    width: 760px;
+    width: 960px;
+    margin: 0 auto;
 }
-/* 책 배경 슬라이더 카드 */
-.slider-card {
+
+/* 책 배경 슬라이더 카드 (비율 유지를 위해 높이 지정 및 찌그러짐 방지) */
+.book-card {
     position: relative;
     background-color: transparent; 
     clip-path: none;
-    background-image: url('image/book-bg.png'); /* 이미지 경로 확인 */
-    background-size: 100% 100%;
+    background-image: url('image/book-bg.png');
+    background-size: 90% 100%; /* 고유 비율 유지 */
     background-repeat: no-repeat;
     background-position: center; 
-    padding: 100px 80px 140px; 
-    width: 760px; 
-    min-height: 400px; 
+    padding: 120px 100px 140px; 
+    width: 960px; 
+    min-height: 520px; /* 높이를 넉넉히 주어 책이 눌리지 않게 함 */
+    box-sizing: border-box;
 }
+
 .book-spine {
     display: none;
 }
-.slider-content-group {
+
+.book-content-group {
     display: flex;
     flex-direction: column;
     align-items: center;
-    transition: all 0.3s ease; 
+    transition: opacity 0.25s ease; 
     opacity: 1;
-    transform: scale(1);
+    width: 100%;
 }
-.step-badge {
+
+.book-step-badge {
+    background-color: #CB2000;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 8px 24px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+.book-card h3 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #111;
+}
+.book-card-desc {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    font-weight: 500;
+}
+.book-card-tags {
+    display: flex;
+    gap: 12px;
+}
+.book-card-tags span {
     background-color: #CB2000;
     color: #ffffff;
     font-size: 14px;
-    font-weight: 800;
-    padding: 6px 20px;
-    border-radius: 20px;
-    margin-bottom: 25px;
-}
-.slider-card h3 {
-    font-size: 26px;
-    font-weight: 800;
-    margin-bottom: 25px;
-}
-.card-desc {
-    font-size: 16px;
-    color: #333;
-    line-height: 1.6;
-    margin-bottom: 30px;
-    font-weight: 500;
-}
-.card-tags {
-    display: flex;
-    gap: 10px;
-}
-.card-tags span {
-    background-color: #CB2000;
-    color: #ffffff;
-    font-size: 13px;
     font-weight: 600;
-    padding: 8px 18px;
+    padding: 8px 20px;
     border-radius: 20px;
 }
-.mascot-peeking {
+
+/* 캐릭터(마스코트) 크기를 키우고 아래쪽에 걸쳐지도록 설정 (z-index: 1) */
+.book-mascot-peeking {
     position: absolute;
-    bottom: -40px; 
+    bottom: -20px; 
     left: 50%;
     transform: translateX(-50%);
-    width: 250px;
-    z-index: 2;
+    width: 230px; /* 캐릭터 크기 확대 */
+    z-index: 1; 
+    pointer-events: none;
 }
-.mascot-peeking img {
+.book-mascot-peeking img {
     width: 100%;
     height: auto;
 }
-.detail-btn {
+
+/* '자세히 보기' 버튼을 캐릭터보다 위(앞)에 오도록 z-index 설정 (z-index: 3) */
+/* '자세히 보기' 버튼 (마우스 올렸을 때 크기 변화 없이 색상만 부드럽게 변경) */
+.book-detail-btn {
     position: absolute;
-    bottom: -60px; 
+    bottom: -35px; 
     left: 50%;
     transform: translateX(-50%);
     background-color: #FE7157;
     color: #ffffff;
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 800;
-    padding: 20px 70px;
+    padding: 18px 80px;
     border: none;
     border-radius: 40px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
     cursor: pointer;
-    z-index: 3;
+    z-index: 3; 
     white-space: nowrap;
-    transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease; /* transform 효과 제거 */
     font-family: inherit;
 }
-.detail-btn:hover {
-    background-color: #f9f9f9;
+.book-detail-btn:hover {
+    background-color: #e55e45;
+    transform: translateX(-50%) !important; /* 마우스 올려도 위치와 크기 고정 */
 }
-
 
 /* ==========================================================================
    12. [섹션 10] 하루 15분 효과 (진회색 -> 하늘색 배경)
@@ -1833,32 +1850,57 @@ footer {
 
 
 /* ==========================================================================
-   24. [디테일 모달 창 스타일 (이미지 배경 적용)]
+   24. [캐릭터 전용 디테일 모달 창 스타일]
 ========================================================================== */
-.modal-overlay {
+.character-modal-overlay {
     position: fixed; top: 0; left: 0; width: 100%; height: 100%;
     background: rgba(0, 0, 0, 0.6); display: none; justify-content: center; align-items: center; z-index: 9999;
 }
 
-.modal-box { 
-    background: url('image/madal.png') repeat center center; /* #ffffff 제거 */
+.character-modal-box { 
+    background-image: url('image/madal.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover; /* 모달 크기에 딱 맞게 꽉 채우기 */
     width: 90%; max-width: 900px; height: 85vh;
     padding: 30px 40px; border-radius: 24px; position: relative; 
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); display: flex; flex-direction: column; text-align: left;
     overflow-y: auto;
+    font-family: 'Maplestory OTF', sans-serif; /* 맵플스토리 폰트 적용 */
 }
 
-.close-btn { 
+.character-modal-close-btn { 
     position: absolute; top: 25px; right: 30px; border: none; 
     background: none; font-size: 26px; cursor: pointer; color: #333; z-index: 10;
 }
 
-.modal-main-title {
-    text-align: center; font-size: 24px; font-weight: 800; color: #111; margin: 0 0 20px 0;
+.character-modal-main-title {
+    text-align: center; font-size: 28px; font-weight: 800; color: #111; margin: 0 0 30px 0;
+    font-family: 'Maplestory OTF', sans-serif;
 }
 
-.modal-content-body {
-    font-size: 1rem; color: #333; line-height: 1.6;
+/* 6개 캐릭터 이미지가 들어갈 그리드 레이아웃 */
+.character-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px 0;
+    margin-top: 40px; /* 이 부분을 추가하거나 숫자를 키워주면 이미지가 전체적으로 아래로 내려갑니다! */
+    justify-items: center;
+    align-items: center;
+}
+
+.character-modal-grid img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media screen and (max-width: 768px) {
+    .character-modal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 
